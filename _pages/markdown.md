@@ -13,6 +13,7 @@ redirect_from:
 
 * Basic config options: _config.yml
 * Top navigation bar config: _data/navigation.yml
+* Work experience on the CV, with optional logos: _data/experience.yml
 * Single pages: _pages/
 * Collections of pages are .md or .html files in:
   * _publications/
@@ -41,6 +42,8 @@ redirect_from:
   * This means that Google Analytics is supported, and [the wiki](https://github.com/academicpages/academicpages.github.io/wiki/Adding-Google-Analytics) should contain the most up-to-date information on getting it working.
 
 * Your CV can be written using either Markdown ([preview](https://academicpages.github.io/cv/)) or generated via JSON ([preview](https://academicpages.github.io/cv-json/)) and the layouts are slightly different. You can update the path to the one being used in `_data/navigation.yml` with the JSON formatted CV being hidden by default.
+
+* The CV's work experience comes from `_data/experience.yml` and is shown with `{% raw %}{% include experience.html %}{% endraw %}`. Each organization can have a link, a logo, a location and one or more roles with dates and bullet points. Logos of any shape are scaled to the same size. The include can be used on any page, for example a separate industry experience page.
 
  * The [Liquid syntax guide](https://shopify.github.io/liquid/tags/control-flow/) is a useful guide for those that want to add functionality to the template or to become contributors to the [template on GitHub](https://github.com/academicpages/academicpages.github.io).
 

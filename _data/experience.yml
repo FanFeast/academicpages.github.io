@@ -1,0 +1,31 @@
+# Work experience, newest first. Shown on the CV page by {% include experience.html %}.
+#
+# organization: name shown as the heading (required)
+# url:          link for the name (optional)
+# logo:         path to an image, e.g. /images/logo.png (optional); any shape is scaled to fit
+# location:     shown under the name (optional)
+# roles:        one or more positions at this organization, newest first
+#   title:      position (required)
+#   dates:      free text, e.g. "Spring 2024" or "Jan 2022 - Present" (optional)
+#   bullets:    list of Markdown strings (optional)
+
+- organization: GitHub University
+  url: https://github.com
+  logo: /images/favicon-192x192.png
+  location: Anywhere, Earth
+  roles:
+    - title: Academic Pages Collaborator
+      dates: Spring 2024
+      bullets:
+        - "Duties include: Updates and improvements to template"
+        - "Supervisor: The Users"
+    - title: Research Assistant
+      dates: Fall 2015
+      bullets:
+        - "Duties included: Merging pull requests"
+        - "Supervisor: Professor Hub"
+    - title: Research Assistant
+      dates: Summer 2015
+      bullets:
+        - "Duties included: Tagging issues"
+        - "Supervisor: Professor Git"

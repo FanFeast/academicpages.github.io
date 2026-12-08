@@ -1,0 +1,33 @@
+{% comment %}
+  Work experience list with optional logos.
+  Usage: {% include experience.html %} renders _data/experience.yml.
+  To render a different data file: {% include experience.html data=site.data.my_file %}
+{% endcomment %}
+{% assign experience = include.data | default: site.data.experience %}
+<div class="experience">
+{% for org in experience %}
+  <section class="experience__item">
+    <div class="experience__header">
+      <div>
+        <h3 class="experience__organization">{% if org.url %}<a href="{{ org.url }}">{{ org.organization }}</a>{% else %}{{ org.organization }}{% endif %}</h3>
+        {% if org.location %}<p class="experience__location">{{ org.location }}</p>{% endif %}
+      </div>
+      {% if org.logo %}<div class="experience__logo"><img src="{{ org.logo | relative_url }}" alt="{{ org.organization }} logo" loading="lazy"></div>{% endif %}
+    </div>
+    {% for role in org.roles %}
+    <div class="experience__role">
+      <div class="experience__role-header">
+        <span class="experience__title">{{ role.title }}</span>
+        {% if role.dates %}<span class="experience__dates">{{ role.dates }}</span>{% endif %}
+      </div>
+      {% if role.bullets %}
+      <ul>
+        {% for bullet in role.bullets %}<li>{{ bullet | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </section>
+{% endfor %}
+</div>
